@@ -1,0 +1,126 @@
+# ================================
+# 1. Load Packages
+# ================================
+library(tesseract)
+library(magick)
+library(stringr)
+library(readr)
+library(dplyr)
+
+# ================================
+# 2. Helper Functions
+# ================================
+get_val <- function(text, pattern) {
+  match <- str_match(text, regex(pattern, ignore_case = TRUE))
+  if (!is.null(match) && nrow(match) > 0 && ncol(match) >= 2) {
+    val <- match[1,2]
+    if (!is.na(val)) str_squish(val) else NA
+  } else {
+    NA
+  }
+}
+
+save_raw_text <- function(text, img_path, folder) {
+  txt_file <- file.path(folder, paste0(tools::file_path_sans_ext(basename(img_path)), ".txt"))
+  writeLines(text, txt_file)
+}
+
+# ================================
+# 3. Invoice Processing
+# ================================
+process_invoice <- function(img_path) {
+  img <- image_read(img_path)
+  text <- ocr(img)
+  save_raw_text(text, img_path, dirname(img_path))
+  
+  tibble(
+    File = basename(img_path),
+    Name = get_val(text, "(?<=Name:).*"),
+    Invoice_Number = get_val(text, "(?:Invoice\\s*No|Number)[:\\s]+([A-Z0-9-]+)"),
+    Date = get_val(text, "\\d{2}[-/]\\d{2}[-/]\\d{4}"),
+    Total_Amount = get_val(text, "(?:Total|Grand\\s*Total)[:\\s]+([0-9,.]+)")
+  )
+}
+
+# ================================
+# 4. Prescription Processing
+# ================================
+process_prescription <- function(img_path) {
+  img <- image_read(img_path)
+  text <- ocr(img)
+  save_raw_text(text, img_path, dirname(img_path))
+  
+  tibble(
+    File = basename(img_path),
+    Patient = get_val(text, "(?:Patient|Name)[:\\s]+([A-Za-z ]+)"),
+    Doctor = get_val(text, "(?:Dr\\.?|Doctor)[:\\s]+([A-Za-z ]+)"),
+    Date = get_val(text, "\\d{2}[-/]\\d{2}[-/]\\d{4}"),
+    Medicine = ifelse(length(str_extract_all(text, "[A-Za-z]+\\s\\d+mg")[[1]]) > 0,
+                      paste(str_extract_all(text, "[A-Za-z]+\\s\\d+mg")[[1]], collapse=", "),
+                      NA)
+  )
+}
+
+# ================================
+# 5. Boarding Pass Processing
+# ================================
+process_boardingpass <- function(img_path) {
+  img <- image_read(img_path)
+  text <- ocr(img)
+  save_raw_text(text, img_path, dirname(img_path))
+  
+  tibble(
+    File = basename(img_path),
+    Passenger = get_val(text, "(?:Passenger|Name)[:\\s]+([A-Za-z ]+)"),
+    Flight = get_val(text, "(?:Flight|Flight No)[:\\s]+([A-Z0-9]+)"),
+    Date = get_val(text, "\\d{2}[-/]\\d{2}[-/]\\d{4}"),
+    Seat = get_val(text, "(?:Seat|Gate)[:\\s]+([A-Z0-9]+)")
+  )
+}
+
+# ================================
+# 6. Business Card Processing
+# ================================
+process_businesscard <- function(img_path) {
+  img <- image_read(img_path)
+  text <- ocr(img)
+  save_raw_text(text, img_path, dirname(img_path))
+  
+  tibble(
+    File = basename(img_path),
+    Name = get_val(text, "([A-Z][a-z]+\\s[A-Z][a-z]+)"),
+    Company = get_val(text, "(?:Company|Inc|Solutions)[:\\s]*([A-Za-z ]+)"),
+    Phone = get_val(text, "\\+?\\d{2}\\s?\\d{5}\\s?\\d{5}|\\b\\d{10}\\b"),
+    Email = get_val(text, "[[:alnum:]._-]+@[[:alnum:].-]+\\.[[:alpha:]]{2,}")
+  )
+}
+
+# ================================
+# 7. Run for Each Folder
+# ================================
+main_folder <- "C:/Users/Bhargavi/OneDrive/Desktop/OCR Assignment-1"
+
+# Invoice
+invoice_imgs <- list.files(file.path(main_folder, "Invoice"), pattern="\\.(jpg|jpeg|png)$", full.names=TRUE)
+invoice_data <- bind_rows(lapply(invoice_imgs, process_invoice))
+write_csv(invoice_data, file.path(main_folder, "Invoice/invoice_data.csv"))
+
+# Prescription
+prescription_imgs <- list.files(file.path(main_folder, "Medical_Prescription"), pattern="\\.(jpg|jpeg|png)$", full.names=TRUE)
+prescription_data <- bind_rows(lapply(prescription_imgs, process_prescription))
+write_csv(prescription_data, file.path(main_folder, "Medical_Prescription/prescription_data.csv"))
+
+# Boarding Pass
+boarding_imgs <- list.files(file.path(main_folder, "Boarding_Pass"), pattern="\\.(jpg|jpeg|png)$", full.names=TRUE)
+boarding_data <- bind_rows(lapply(boarding_imgs, process_boardingpass))
+write_csv(boarding_data, file.path(main_folder, "Boarding_Pass/boardingpass_data.csv"))
+
+# Business Card
+card_imgs <- list.files(file.path(main_folder, "Business_Card"), pattern="\\.(jpg|jpeg|png)$", full.names=TRUE)
+card_data <- bind_rows(lapply(card_imgs, process_businesscard))
+write_csv(card_data, file.path(main_folder, "Business_Card/businesscard_data.csv"))
+
+# ================================
+# 8. Completion Message
+# ================================
+cat("\n Process Complete! Check each folder for its CSV and TXT files.\n")

@@ -1,0 +1,10 @@
+"Feature","MeanDecreaseAccuracy","MeanDecreaseGini"
+"exclamation_count",7.94504788074382,43.4844987512263
+"word_count",6.91070559315096,34.6508140114888
+"avg_word_length",6.06180856809821,28.6454049721239
+"repeated_word_count",2.76606634745346,4.42152810298019
+"sentiment",2.94470405012892,3.3124357096347
+"review_length",2.85970344709688,2.82614268459831
+"unique_word_ratio",2.15931831380585,1.89859243461447
+"capital_word_count",0,0
+"question_mark_count",0,0

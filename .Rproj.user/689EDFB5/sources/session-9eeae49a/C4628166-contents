@@ -1,0 +1,46 @@
+# Load packages
+library(rvest)
+library(httr)
+library(xml2)
+library(dplyr)
+library(readr)
+
+# Base URL
+base_url <- "https://books.toscrape.com/catalogue/page-"
+
+# Empty list to store results
+all_books <- list()
+
+# Loop through all 50 pages
+for (i in 1:50) {
+  url <- paste0(base_url, i, ".html")
+  webpage <- read_html(url)
+  
+  titles <- webpage %>% html_nodes(".product_pod h3 a") %>% html_attr("title")
+  prices <- webpage %>% html_nodes(".price_color") %>% html_text()
+  ratings <- webpage %>% html_nodes(".star-rating") %>% html_attr("class")
+  ratings <- gsub("star-rating ", "", ratings)
+  links <- webpage %>% html_nodes(".product_pod h3 a") %>% html_attr("href")
+  links <- paste0("https://books.toscrape.com/catalogue/", links)
+  
+  page_data <- data.frame(
+    Title = titles,
+    Price = prices,
+    Rating = ratings,
+    URL = links,
+    stringsAsFactors = FALSE
+  )
+  
+  all_books[[i]] <- page_data
+}
+
+# Combine all pages into one data frame
+books_data <- bind_rows(all_books)
+
+# Handle missing values
+books_data[books_data == ""] <- NA
+
+# Save to CSV
+write_csv(books_data, "books_data_full.csv")
+
+cat("\n Scraping complete! Check 'books_data_full.csv' for all 1000 books.\n")

@@ -1,0 +1,352 @@
+# ============================================================
+# DEMONETISATION TWITTER DATASET - NLP ANALYSIS
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. Load Required Libraries
+# ------------------------------------------------------------
+install.packages("tidyverse")
+install.packages("tidytext")
+install.packages("SnowballC")
+install.packages("textstem")
+install.packages("janitor")
+library(tidyverse)
+library(tidytext)
+library(SnowballC)
+library(textstem)
+
+
+# ------------------------------------------------------------
+# 2. Import CSV Datasets
+# ------------------------------------------------------------
+
+data <- read.csv(
+  "C:/Users/Bhargavi/OneDrive/Desktop/OCR Assignment-1/#Demonetisation_Twitter_Dataset.csv",
+  stringsAsFactors = FALSE,
+  fileEncoding = "latin1"
+)
+
+# Display column names
+print(names(data))
+
+
+# ------------------------------------------------------------
+# 3. Extract Text Columns
+# ------------------------------------------------------------
+
+text_data <- data[[which(names(data) == "text")[1]]]
+text_data <- as.character(text_data)
+
+
+# ------------------------------------------------------------
+# 4. Convert Text to Lowercase
+# ------------------------------------------------------------
+
+text_data <- tolower(text_data)
+
+
+# ------------------------------------------------------------
+# 5. Remove Punctuation
+# ------------------------------------------------------------
+
+text_data <- gsub("[[:punct:]]", " ", text_data)
+
+
+# ------------------------------------------------------------
+# 6. Remove Numbers and Special Characters
+# ------------------------------------------------------------
+
+text_data <- gsub("[^a-z[:space:]]", " ", text_data)
+
+
+# ------------------------------------------------------------
+# 7. Remove Extra White Spaces
+# ------------------------------------------------------------
+
+text_data <- gsub("\\s+", " ", text_data)
+text_data <- trimws(text_data)
+
+
+# ------------------------------------------------------------
+# 8. Remove Stop Words
+# ------------------------------------------------------------
+
+stop_words_vector <- stop_words$word
+
+text_data <- sapply(text_data, function(x) {
+  words <- unlist(strsplit(x, "\\s+"))
+  words <- words[!words %in% stop_words_vector]
+  paste(words, collapse = " ")
+})
+
+text_data <- unname(text_data)
+
+cat("\nFirst 10 Cleaned Tweets:\n")
+print(head(text_data, 10))
+
+
+# ------------------------------------------------------------
+# 9. Create Cleaned Data Frame
+# ------------------------------------------------------------
+
+clean_data <- data.frame(
+  tweet_id = seq_along(text_data),
+  text = text_data,
+  stringsAsFactors = FALSE
+)
+
+
+# ------------------------------------------------------------
+# 10. Tokenization
+# ------------------------------------------------------------
+
+tokens <- clean_data %>%
+  unnest_tokens(word, text)
+
+cat("\nTokenized Words:\n")
+print(head(tokens, 20))
+
+
+# ------------------------------------------------------------
+# 11. Stemming
+# ------------------------------------------------------------
+
+tokens$stemmed_word <- wordStem(
+  tokens$word,
+  language = "english"
+)
+
+cat("\nStemmed Words:\n")
+print(head(tokens, 20))
+
+
+# ------------------------------------------------------------
+# 12. Lemmatization
+# ------------------------------------------------------------
+
+tokens$lemmatized_word <- lemmatize_words(tokens$word)
+
+cat("\nLemmatized Words:\n")
+print(head(tokens, 20))
+
+
+# ------------------------------------------------------------
+# 13. Calculate Word Frequencies
+# ------------------------------------------------------------
+
+word_frequency <- tokens %>%
+  count(lemmatized_word, sort = TRUE)
+
+cat("\nTop 20 Most Frequent Words:\n")
+print(head(word_frequency, 20))
+
+
+# ------------------------------------------------------------
+# 14. Visualize Top 20 Most Frequent Words
+# ------------------------------------------------------------
+
+top_words <- word_frequency %>%
+  slice_max(n, n = 20)
+
+ggplot(
+  top_words,
+  aes(
+    x = reorder(lemmatized_word, n),
+    y = n
+  )
+) +
+  geom_col() +
+  coord_flip() +
+  labs(
+    title = "Top 20 Most Frequent Words",
+    x = "Words",
+    y = "Frequency"
+  ) +
+  theme_minimal()
+
+
+# ------------------------------------------------------------
+# 15. Sentiment Analysis Using Bing Lexicon
+# ------------------------------------------------------------
+
+bing <- get_sentiments("bing")
+
+sentiment_words <- tokens %>%
+  inner_join(bing, by = "word")
+
+cat("\nWords Matched With Sentiment Lexicon:\n")
+print(head(sentiment_words, 20))
+
+
+# ------------------------------------------------------------
+# 16. Calculate Sentiment Score for Each Tweet
+# ------------------------------------------------------------
+
+sentiment_scores <- sentiment_words %>%
+  count(tweet_id, sentiment) %>%
+  pivot_wider(
+    names_from = sentiment,
+    values_from = n,
+    values_fill = 0
+  ) %>%
+  mutate(
+    sentiment_score = positive - negative
+  )
+
+
+# ------------------------------------------------------------
+# 17. Classify Each Tweet
+# Positive if score > 0
+# Negative if score < 0
+# Neutral if score = 0
+# ------------------------------------------------------------
+
+tweet_sentiment <- clean_data %>%
+  left_join(sentiment_scores, by = "tweet_id") %>%
+  mutate(
+    positive = replace_na(positive, 0),
+    negative = replace_na(negative, 0),
+    sentiment_score = replace_na(sentiment_score, 0),
+    
+    sentiment_class = case_when(
+      sentiment_score > 0 ~ "Positive",
+      sentiment_score < 0 ~ "Negative",
+      TRUE ~ "Neutral"
+    )
+  )
+
+cat("\nTweet Sentiment Results:\n")
+print(head(tweet_sentiment, 20))
+
+
+# ------------------------------------------------------------
+# 18. Calculate Sentiment Distribution
+# ------------------------------------------------------------
+
+sentiment_distribution <- tweet_sentiment %>%
+  count(sentiment_class)
+
+cat("\nSentiment Distribution:\n")
+print(sentiment_distribution)
+
+
+# ------------------------------------------------------------
+# 19. Visualize Sentiment Distribution
+# ------------------------------------------------------------
+
+ggplot(
+  sentiment_distribution,
+  aes(
+    x = sentiment_class,
+    y = n,
+    fill = sentiment_class
+  )
+) +
+  geom_col() +
+  labs(
+    title = "Sentiment Distribution of Demonetisation Tweets",
+    x = "Sentiment",
+    y = "Number of Tweets"
+  ) +
+  theme_minimal() +
+  theme(
+    legend.position = "none"
+  )
+
+
+# ------------------------------------------------------------
+# 20. Calculate Sentiment Percentage
+# ------------------------------------------------------------
+
+sentiment_summary <- tweet_sentiment %>%
+  count(sentiment_class) %>%
+  mutate(
+    percentage = round(n / sum(n) * 100, 2)
+  )
+
+cat("\nSentiment Summary:\n")
+print(sentiment_summary)
+
+
+# ------------------------------------------------------------
+# 21. Generate Basic Observations
+# ------------------------------------------------------------
+
+dominant_sentiment <- sentiment_summary$sentiment_class[
+  which.max(sentiment_summary$n)
+]
+
+dominant_percentage <- sentiment_summary$percentage[
+  which.max(sentiment_summary$n)
+]
+
+most_frequent_word <- word_frequency$lemmatized_word[1]
+most_frequent_count <- word_frequency$n[1]
+
+cat("\n================ OBSERVATIONS ================\n")
+
+cat(
+  "1. The most frequent lemmatized word is '",
+  most_frequent_word,
+  "' with a frequency of ",
+  most_frequent_count,
+  ".\n",
+  sep = ""
+)
+
+cat(
+  "2. The dominant sentiment in the dataset is ",
+  dominant_sentiment,
+  " with ",
+  dominant_percentage,
+  "% of the tweets.\n",
+  sep = ""
+)
+
+cat(
+  "3. Tweets were classified as Positive, Negative, or Neutral using the Bing sentiment lexicon.\n"
+)
+
+cat(
+  "4. The sentiment score was calculated as the number of positive words minus the number of negative words in each tweet.\n"
+)
+
+cat(
+  "5. The sentiment distribution graph provides a visual comparison of Positive, Negative, and Neutral tweets.\n"
+)
+
+
+# ------------------------------------------------------------
+# 22. Add Cleaned Text and Sentiment Back to Original Dataset
+# ------------------------------------------------------------
+
+data$clean_text <- text_data
+
+data$sentiment <- tweet_sentiment$sentiment_class
+data$sentiment_score <- tweet_sentiment$sentiment_score
+
+
+# ------------------------------------------------------------
+# 23. Display Important Results in RStudio
+# ------------------------------------------------------------
+
+View(data)
+View(tokens)
+View(word_frequency)
+View(tweet_sentiment)
+View(sentiment_summary)
+
+
+# ------------------------------------------------------------
+# 24. Optional: Export Final Dataset
+# ------------------------------------------------------------
+
+write.csv(
+  data,
+  "C:/Users/Bhargavi/OneDrive/Desktop/OCR Assignment-1/#Demonetisation_Twitter_Dataset.csv",
+  row.names = FALSE
+)
+
+cat("\nAnalysis completed successfully!\n")
+cat("Final analyzed CSV saved in Downloads as:\n")
+cat("Demonetisation_Twitter_Analyzed.csv\n")

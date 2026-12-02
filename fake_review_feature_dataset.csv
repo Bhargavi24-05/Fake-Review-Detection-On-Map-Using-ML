@@ -1,0 +1,301 @@
+"review","label","review_id","location","rating","clean_review","sentiment_score","sentiment_category","review_length","word_count","exclamation_count","repeated_word_count","capital_word_count","unique_word_ratio","avg_word_length","question_mark_count","sentiment"
+"The room was clean and the staff was helpful.","genuine",1,"Delhi",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",2,"Delhi",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The check-in process was slightly slow but the room was comfortable.","genuine",3,"Pune",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",4,"Mumbai",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The hotel was good and the location was convenient.","genuine",5,"Pune",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The room was comfortable and the staff was friendly.","genuine",6,"Mumbai",4,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",7,"Mumbai",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The room was clean and the staff was helpful.","genuine",8,"Mumbai",3,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Best hotel ever amazing amazing amazing!!!","fake",9,"Hyderabad",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",10,"Bangalore",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The room was comfortable and the staff was friendly.","genuine",11,"Bangalore",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",12,"Hyderabad",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",13,"Bangalore",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",14,"Pune",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",15,"Mumbai",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",16,"Pune",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Overall, it was a pleasant stay with reasonable service.","genuine",17,"Mumbai",3,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The room was comfortable and the staff was friendly.","genuine",18,"Delhi",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The hotel was good and the location was convenient.","genuine",19,"Mumbai",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Best hotel ever amazing amazing amazing!!!","fake",20,"Delhi",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Best hotel ever amazing amazing amazing!!!","fake",21,"Pune",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Excellent excellent service!!! Wonderful experience!!!","fake",22,"Bangalore",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",23,"Mumbai",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Excellent excellent service!!! Wonderful experience!!!","fake",24,"Delhi",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",25,"Hyderabad",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The room was comfortable and the staff was friendly.","genuine",26,"Hyderabad",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",27,"Delhi",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",28,"Mumbai",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The hotel was good and the location was convenient.","genuine",29,"Hyderabad",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The room was clean and the staff was helpful.","genuine",30,"Bangalore",3,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"The hotel was good and the location was convenient.","genuine",31,"Mumbai",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Best hotel ever amazing amazing amazing!!!","fake",32,"Pune",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Best hotel ever amazing amazing amazing!!!","fake",33,"Bangalore",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Best hotel ever amazing amazing amazing!!!","fake",34,"Pune",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Best hotel ever amazing amazing amazing!!!","fake",35,"Bangalore",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",36,"Hyderabad",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The check-in process was slightly slow but the room was comfortable.","genuine",37,"Bangalore",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",38,"Mumbai",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Excellent excellent service!!! Wonderful experience!!!","fake",39,"Mumbai",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Overall, it was a pleasant stay with reasonable service.","genuine",40,"Bangalore",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The hotel was good and the location was convenient.","genuine",41,"Delhi",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",42,"Hyderabad",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",43,"Mumbai",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",44,"Delhi",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",45,"Delhi",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The hotel was good and the location was convenient.","genuine",46,"Delhi",5,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The check-in process was slightly slow but the room was comfortable.","genuine",47,"Pune",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Best hotel ever amazing amazing amazing!!!","fake",48,"Pune",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was comfortable and the staff was friendly.","genuine",49,"Delhi",4,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Excellent excellent service!!! Wonderful experience!!!","fake",50,"Bangalore",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The room was clean and the staff was helpful.","genuine",51,"Bangalore",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"The hotel was good and the location was convenient.","genuine",52,"Hyderabad",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The check-in process was slightly slow but the room was comfortable.","genuine",53,"Mumbai",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",54,"Mumbai",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Excellent excellent service!!! Wonderful experience!!!","fake",55,"Bangalore",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The room was comfortable and the staff was friendly.","genuine",56,"Mumbai",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Excellent excellent service!!! Wonderful experience!!!","fake",57,"Pune",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",58,"Bangalore",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",59,"Delhi",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The room was comfortable and the staff was friendly.","genuine",60,"Pune",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",61,"Hyderabad",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Overall, it was a pleasant stay with reasonable service.","genuine",62,"Delhi",3,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Excellent excellent service!!! Wonderful experience!!!","fake",63,"Bangalore",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",64,"Mumbai",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Best hotel ever amazing amazing amazing!!!","fake",65,"Hyderabad",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was clean and the staff was helpful.","genuine",66,"Hyderabad",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",67,"Mumbai",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The hotel was good and the location was convenient.","genuine",68,"Mumbai",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Excellent excellent service!!! Wonderful experience!!!","fake",69,"Mumbai",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The room was clean and the staff was helpful.","genuine",70,"Pune",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",71,"Delhi",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",72,"Bangalore",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",73,"Delhi",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The room was comfortable and the staff was friendly.","genuine",74,"Delhi",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",75,"Delhi",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",76,"Bangalore",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The room was clean and the staff was helpful.","genuine",77,"Bangalore",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Best hotel ever amazing amazing amazing!!!","fake",78,"Delhi",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",79,"Bangalore",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The hotel was good and the location was convenient.","genuine",80,"Mumbai",5,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The check-in process was slightly slow but the room was comfortable.","genuine",81,"Delhi",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Best hotel ever amazing amazing amazing!!!","fake",82,"Bangalore",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was clean and the staff was helpful.","genuine",83,"Mumbai",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",84,"Pune",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Best hotel ever amazing amazing amazing!!!","fake",85,"Delhi",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Best hotel ever amazing amazing amazing!!!","fake",86,"Bangalore",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was clean and the staff was helpful.","genuine",87,"Pune",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",88,"Pune",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Excellent excellent service!!! Wonderful experience!!!","fake",89,"Bangalore",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Best hotel ever amazing amazing amazing!!!","fake",90,"Bangalore",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was clean and the staff was helpful.","genuine",91,"Hyderabad",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",92,"Pune",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",93,"Bangalore",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",94,"Hyderabad",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The room was comfortable and the staff was friendly.","genuine",95,"Delhi",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",96,"Mumbai",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The room was clean and the staff was helpful.","genuine",97,"Hyderabad",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",98,"Bangalore",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The check-in process was slightly slow but the room was comfortable.","genuine",99,"Bangalore",3,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Excellent excellent service!!! Wonderful experience!!!","fake",100,"Pune",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Excellent excellent service!!! Wonderful experience!!!","fake",101,"Delhi",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The room was clean and the staff was helpful.","genuine",102,"Delhi",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"The hotel was good and the location was convenient.","genuine",103,"Delhi",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The room was comfortable and the staff was friendly.","genuine",104,"Hyderabad",4,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The hotel was good and the location was convenient.","genuine",105,"Mumbai",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",106,"Hyderabad",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",107,"Mumbai",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",108,"Pune",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",109,"Bangalore",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The hotel was good and the location was convenient.","genuine",110,"Mumbai",5,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The room was clean and the staff was helpful.","genuine",111,"Mumbai",3,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",112,"Delhi",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The room was comfortable and the staff was friendly.","genuine",113,"Hyderabad",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",114,"Pune",3,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The room was clean and the staff was helpful.","genuine",115,"Delhi",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"The room was clean and the staff was helpful.","genuine",116,"Delhi",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",117,"Mumbai",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Best hotel ever amazing amazing amazing!!!","fake",118,"Hyderabad",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was comfortable and the staff was friendly.","genuine",119,"Pune",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",120,"Bangalore",3,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",121,"Bangalore",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",122,"Pune",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Excellent excellent service!!! Wonderful experience!!!","fake",123,"Delhi",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Best hotel ever amazing amazing amazing!!!","fake",124,"Bangalore",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was clean and the staff was helpful.","genuine",125,"Bangalore",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Best hotel ever amazing amazing amazing!!!","fake",126,"Pune",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was comfortable and the staff was friendly.","genuine",127,"Hyderabad",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",128,"Delhi",3,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",129,"Bangalore",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Excellent excellent service!!! Wonderful experience!!!","fake",130,"Mumbai",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Best hotel ever amazing amazing amazing!!!","fake",131,"Delhi",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was clean and the staff was helpful.","genuine",132,"Mumbai",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",133,"Delhi",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",134,"Delhi",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",135,"Pune",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Overall, it was a pleasant stay with reasonable service.","genuine",136,"Hyderabad",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",137,"Bangalore",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The check-in process was slightly slow but the room was comfortable.","genuine",138,"Bangalore",3,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Best hotel ever amazing amazing amazing!!!","fake",139,"Hyderabad",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was clean and the staff was helpful.","genuine",140,"Delhi",3,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",141,"Mumbai",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",142,"Bangalore",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",143,"Hyderabad",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The hotel was good and the location was convenient.","genuine",144,"Mumbai",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",145,"Delhi",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The hotel was good and the location was convenient.","genuine",146,"Delhi",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Excellent excellent service!!! Wonderful experience!!!","fake",147,"Pune",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Excellent excellent service!!! Wonderful experience!!!","fake",148,"Delhi",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Best hotel ever amazing amazing amazing!!!","fake",149,"Mumbai",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",150,"Delhi",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The hotel was good and the location was convenient.","genuine",151,"Delhi",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The hotel was good and the location was convenient.","genuine",152,"Pune",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The check-in process was slightly slow but the room was comfortable.","genuine",153,"Mumbai",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The hotel was good and the location was convenient.","genuine",154,"Mumbai",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Overall, it was a pleasant stay with reasonable service.","genuine",155,"Mumbai",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The check-in process was slightly slow but the room was comfortable.","genuine",156,"Bangalore",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",157,"Pune",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Excellent excellent service!!! Wonderful experience!!!","fake",158,"Hyderabad",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The hotel was good and the location was convenient.","genuine",159,"Hyderabad",5,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The hotel was good and the location was convenient.","genuine",160,"Delhi",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",161,"Delhi",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Excellent excellent service!!! Wonderful experience!!!","fake",162,"Hyderabad",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Excellent excellent service!!! Wonderful experience!!!","fake",163,"Pune",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",164,"Bangalore",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The hotel was good and the location was convenient.","genuine",165,"Mumbai",5,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",166,"Hyderabad",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Overall, it was a pleasant stay with reasonable service.","genuine",167,"Bangalore",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Best hotel ever amazing amazing amazing!!!","fake",168,"Hyderabad",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was comfortable and the staff was friendly.","genuine",169,"Pune",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The room was clean and the staff was helpful.","genuine",170,"Mumbai",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",171,"Delhi",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",172,"Pune",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Excellent excellent service!!! Wonderful experience!!!","fake",173,"Pune",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",174,"Delhi",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",175,"Mumbai",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",176,"Bangalore",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The room was clean and the staff was helpful.","genuine",177,"Hyderabad",3,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Excellent excellent service!!! Wonderful experience!!!","fake",178,"Delhi",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",179,"Bangalore",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",180,"Hyderabad",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",181,"Delhi",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The check-in process was slightly slow but the room was comfortable.","genuine",182,"Pune",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The hotel was good and the location was convenient.","genuine",183,"Hyderabad",5,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The room was clean and the staff was helpful.","genuine",184,"Mumbai",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",185,"Bangalore",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",186,"Mumbai",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The room was comfortable and the staff was friendly.","genuine",187,"Pune",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Best hotel ever amazing amazing amazing!!!","fake",188,"Hyderabad",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was comfortable and the staff was friendly.","genuine",189,"Mumbai",4,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The room was clean and the staff was helpful.","genuine",190,"Hyderabad",3,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"The room was clean and the staff was helpful.","genuine",191,"Pune",3,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"The check-in process was slightly slow but the room was comfortable.","genuine",192,"Pune",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",193,"Mumbai",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Best hotel ever amazing amazing amazing!!!","fake",194,"Bangalore",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",195,"Mumbai",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",196,"Pune",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",197,"Pune",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",198,"Pune",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",199,"Bangalore",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",200,"Pune",3,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",201,"Delhi",5,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The hotel was good and the location was convenient.","genuine",202,"Mumbai",5,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Excellent excellent service!!! Wonderful experience!!!","fake",203,"Pune",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Overall, it was a pleasant stay with reasonable service.","genuine",204,"Pune",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",205,"Hyderabad",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The room was comfortable and the staff was friendly.","genuine",206,"Hyderabad",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",207,"Bangalore",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",208,"Bangalore",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The check-in process was slightly slow but the room was comfortable.","genuine",209,"Bangalore",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Excellent excellent service!!! Wonderful experience!!!","fake",210,"Hyderabad",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",211,"Bangalore",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The room was comfortable and the staff was friendly.","genuine",212,"Pune",4,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",213,"Delhi",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",214,"Hyderabad",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Excellent excellent service!!! Wonderful experience!!!","fake",215,"Bangalore",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The check-in process was slightly slow but the room was comfortable.","genuine",216,"Mumbai",3,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The room was comfortable and the staff was friendly.","genuine",217,"Pune",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Excellent excellent service!!! Wonderful experience!!!","fake",218,"Bangalore",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The room was clean and the staff was helpful.","genuine",219,"Pune",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"The check-in process was slightly slow but the room was comfortable.","genuine",220,"Delhi",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The hotel was good and the location was convenient.","genuine",221,"Pune",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",222,"Delhi",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Best hotel ever amazing amazing amazing!!!","fake",223,"Delhi",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was comfortable and the staff was friendly.","genuine",224,"Mumbai",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",225,"Delhi",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",226,"Bangalore",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",227,"Mumbai",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",228,"Pune",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The room was comfortable and the staff was friendly.","genuine",229,"Hyderabad",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Excellent excellent service!!! Wonderful experience!!!","fake",230,"Delhi",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",231,"Bangalore",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The check-in process was slightly slow but the room was comfortable.","genuine",232,"Hyderabad",3,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The room was comfortable and the staff was friendly.","genuine",233,"Hyderabad",4,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",234,"Bangalore",3,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",235,"Pune",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The room was clean and the staff was helpful.","genuine",236,"Pune",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",237,"Bangalore",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",238,"Delhi",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Best hotel ever amazing amazing amazing!!!","fake",239,"Hyderabad",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",240,"Mumbai",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",241,"Pune",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",242,"Bangalore",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The room was comfortable and the staff was friendly.","genuine",243,"Bangalore",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",244,"Bangalore",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",245,"Delhi",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",246,"Mumbai",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",247,"Mumbai",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The room was clean and the staff was helpful.","genuine",248,"Delhi",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"The check-in process was slightly slow but the room was comfortable.","genuine",249,"Hyderabad",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",250,"Bangalore",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Excellent excellent service!!! Wonderful experience!!!","fake",251,"Delhi",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The hotel was good and the location was convenient.","genuine",252,"Delhi",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The room was comfortable and the staff was friendly.","genuine",253,"Pune",4,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",254,"Hyderabad",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",255,"Hyderabad",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"The room was comfortable and the staff was friendly.","genuine",256,"Pune",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The room was comfortable and the staff was friendly.","genuine",257,"Pune",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The room was clean and the staff was helpful.","genuine",258,"Pune",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",259,"Hyderabad",5,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Best hotel ever amazing amazing amazing!!!","fake",260,"Hyderabad",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The hotel was good and the location was convenient.","genuine",261,"Bangalore",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Excellent excellent service!!! Wonderful experience!!!","fake",262,"Mumbai",4,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The room was comfortable and the staff was friendly.","genuine",263,"Mumbai",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Best hotel ever amazing amazing amazing!!!","fake",264,"Bangalore",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Overall, it was a pleasant stay with reasonable service.","genuine",265,"Mumbai",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The room was clean and the staff was helpful.","genuine",266,"Pune",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",267,"Delhi",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The hotel was good and the location was convenient.","genuine",268,"Hyderabad",4,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",269,"Delhi",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"Best hotel ever amazing amazing amazing!!!","fake",270,"Pune",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was clean and the staff was helpful.","genuine",271,"Mumbai",5,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Excellent excellent service!!! Wonderful experience!!!","fake",272,"Bangalore",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",273,"Bangalore",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",274,"Pune",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"The hotel was good and the location was convenient.","genuine",275,"Hyderabad",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The check-in process was slightly slow but the room was comfortable.","genuine",276,"Pune",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"Best hotel ever amazing amazing amazing!!!","fake",277,"Bangalore",4,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"The room was comfortable and the staff was friendly.","genuine",278,"Delhi",3,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",279,"Bangalore",4,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75
+"The room was comfortable and the staff was friendly.","genuine",280,"Hyderabad",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"The room was comfortable and the staff was friendly.","genuine",281,"Hyderabad",5,"the room was comfortable and the staff was friendly",1.25,"Positive",52,9,0,2,0,0.777777777777778,4.88888888888889,0,1.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",282,"Bangalore",3,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",283,"Delhi",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Excellent excellent service!!! Wonderful experience!!!","fake",284,"Delhi",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"The hotel was good and the location was convenient.","genuine",285,"Mumbai",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The room was clean and the staff was helpful.","genuine",286,"Hyderabad",4,"the room was clean and the staff was helpful",1.5,"Positive",45,9,0,2,0,0.777777777777778,4.11111111111111,0,1.5
+"Best hotel ever amazing amazing amazing!!!","fake",287,"Hyderabad",5,"best hotel ever amazing amazing amazing",1,"Positive",42,6,3,1,0,0.833333333333333,6.16666666666667,0,1
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",288,"Pune",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",289,"Delhi",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Overall, it was a pleasant stay with reasonable service.","genuine",290,"Mumbai",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"Overall, it was a pleasant stay with reasonable service.","genuine",291,"Delhi",4,"overall it was a pleasant stay with reasonable service",1.5,"Positive",56,9,0,0,0,1,5.33333333333333,0,1.5
+"The hotel was good and the location was convenient.","genuine",292,"Bangalore",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"The check-in process was slightly slow but the room was comfortable.","genuine",293,"Mumbai",5,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The check-in process was slightly slow but the room was comfortable.","genuine",294,"Hyderabad",4,"the check in process was slightly slow but the room was comfortable",0.25,"Positive",68,11,0,2,0,0.818181818181818,5.27272727272727,0,0.25
+"The hotel was good and the location was convenient.","genuine",295,"Delhi",3,"the hotel was good and the location was convenient",1.55,"Positive",51,9,0,2,0,0.777777777777778,4.77777777777778,0,1.55
+"Excellent excellent service!!! Wonderful experience!!!","fake",296,"Delhi",5,"excellent excellent service wonderful experience",1.75,"Positive",54,5,6,1,0,0.8,10,0,1.75
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",297,"Mumbai",4,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",298,"Mumbai",4,"amazing amazing amazing hotel best hotel ever",1,"Positive",51,7,6,2,0,0.714285714285714,6.42857142857143,0,1
+"Absolutely perfect hotel!!! Everything was amazing!!!","fake",299,"Bangalore",5,"absolutely perfect hotel everything was amazing",1.25,"Positive",53,6,6,0,0,1,8,0,1.25
+"Fantastic hotel!!! Loved it!!! Best stay ever!!!","fake",300,"Mumbai",5,"fantastic hotel loved it best stay ever",1.75,"Positive",48,7,9,0,0,1,6,0,1.75

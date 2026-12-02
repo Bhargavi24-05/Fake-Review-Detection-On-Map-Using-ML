@@ -1,0 +1,421 @@
+rainfall <- read.csv("C:/Users/Bhargavi/OneDrive/Desktop/OCR Assignment-1/Rainfall.csv")
+
+head(rainfall, 10)
+dim(rainfall)
+names(rainfall)
+str(rainfall)
+summary(rainfall)
+colSums(is.na(rainfall))
+sum(duplicated(rainfall))
+
+rainfall <- unique(rainfall)
+
+rainfall$winddirection[
+  is.na(rainfall$winddirection)
+] <- median(rainfall$winddirection, na.rm = TRUE)
+
+rainfall$windspeed[
+  is.na(rainfall$windspeed)
+] <- median(rainfall$windspeed, na.rm = TRUE)
+
+colSums(is.na(rainfall))
+table(rainfall$rainfall)
+
+prop.table(table(rainfall$rainfall)) * 100
+# Question 4(a): Bar Chart
+
+barplot(
+  table(rainfall$rainfall),
+  main = "Rainfall Distribution",
+  xlab = "Rainfall",
+  ylab = "Frequency",
+  col = c("skyblue", "lightgreen")
+)
+hist(
+  rainfall$temparature,
+  main = "Temperature Distribution",
+  xlab = "Temperature",
+  ylab = "Frequency",
+  col = "lightblue",
+  border = "black"
+)
+plot(
+  rainfall$humidity,
+  rainfall$cloud,
+  main = "Humidity vs Cloud Cover",
+  xlab = "Humidity",
+  ylab = "Cloud Cover",
+  col = "blue",
+  pch = 19
+)
+# Question 4(d): Correlation Heatmap
+
+# Select numerical columns
+numeric_data <- rainfall[
+  , sapply(rainfall, is.numeric)
+]
+
+# Calculate correlation matrix
+cor_matrix <- cor(
+  numeric_data,
+  use = "complete.obs"
+)
+
+# Display correlation matrix
+print(round(cor_matrix, 2))
+
+# Create heatmap
+heatmap(
+  cor_matrix,
+  main = "Correlation Heatmap",
+  col = heat.colors(20),
+  symm = TRUE
+)
+# Question 5: Data Preprocessing
+
+# Check missing values
+colSums(is.na(rainfall))
+
+# Replace missing values in numerical columns
+for (col in names(rainfall)) {
+  if (is.numeric(rainfall[[col]])) {
+    rainfall[[col]][is.na(rainfall[[col]])] <-
+      median(rainfall[[col]], na.rm = TRUE)
+  }
+}
+
+# Convert rainfall into a factor
+rainfall$rainfall <- factor(
+  tolower(trimws(rainfall$rainfall)),
+  levels = c("no", "yes")
+)
+
+# Check structure after preprocessing
+str(rainfall)
+
+# Display rainfall categories
+table(rainfall$rainfall)
+
+# Verify missing values
+colSums(is.na(rainfall))
+
+# Display first 10 records
+head(rainfall, 10)
+# Question 6: Train-Test Split
+
+# Set seed for reproducibility
+set.seed(123)
+
+# Calculate number of training records
+train_size <- floor(0.8 * nrow(rainfall))
+
+# Randomly select training indices
+train_index <- sample(
+  1:nrow(rainfall),
+  size = train_size
+)
+
+# Create training dataset (80%)
+train_data <- rainfall[train_index, ]
+
+# Create testing dataset (20%)
+test_data <- rainfall[-train_index, ]
+
+# Display dimensions
+cat("Training Dataset Dimensions:\n")
+print(dim(train_data))
+
+cat("Testing Dataset Dimensions:\n")
+print(dim(test_data))
+
+# Display first 10 training records
+head(train_data, 10)
+
+# Display first 10 testing records
+head(test_data, 10)
+# Question 7: Logistic Regression Model
+
+# Ensure rainfall is a factor
+train_data$rainfall <- factor(
+  train_data$rainfall,
+  levels = c("no", "yes")
+)
+
+test_data$rainfall <- factor(
+  test_data$rainfall,
+  levels = c("no", "yes")
+)
+
+# Train Logistic Regression model
+log_model <- glm(
+  rainfall ~ pressure + temparature +
+    humidity + cloud + sunshine + windspeed,
+  data = train_data,
+  family = binomial(link = "logit")
+)
+
+# Display model summary
+summary(log_model)
+
+# Predict rainfall probabilities
+log_prob <- predict(
+  log_model,
+  newdata = test_data,
+  type = "response"
+)
+
+# Convert probabilities into Yes/No predictions
+log_pred <- ifelse(
+  log_prob >= 0.5,
+  "yes",
+  "no"
+)
+
+# Convert predictions into factor
+log_pred <- factor(
+  log_pred,
+  levels = c("no", "yes")
+)
+
+# Display predicted rainfall
+print(log_pred)
+
+# Compare actual and predicted rainfall
+log_results <- data.frame(
+  Actual = test_data$rainfall,
+  Predicted = log_pred,
+  Probability = round(log_prob, 3)
+)
+
+# Display first 10 predictions
+head(log_results, 10)
+install.packages("rpart")
+install.packages("rpart.plot")
+# Question 8: Decision Tree Classification
+
+# Load required libraries
+library(rpart)
+library(rpart.plot)
+
+# Ensure rainfall is a factor
+train_data$rainfall <- factor(
+  train_data$rainfall,
+  levels = c("no", "yes")
+)
+
+test_data$rainfall <- factor(
+  test_data$rainfall,
+  levels = c("no", "yes")
+)
+
+# Train Decision Tree model
+tree_model <- rpart(
+  rainfall ~ pressure + temparature +
+    humidity + cloud + sunshine + windspeed,
+  data = train_data,
+  method = "class"
+)
+
+# Display Decision Tree model summary
+print(tree_model)
+
+# Visualize Decision Tree
+rpart.plot(
+  tree_model,
+  main = "Decision Tree for Rainfall Prediction",
+  type = 2,
+  extra = 104,
+  fallen.leaves = TRUE
+)
+
+# Predict rainfall using testing dataset
+tree_pred <- predict(
+  tree_model,
+  newdata = test_data,
+  type = "class"
+)
+
+# Display predicted rainfall
+print(tree_pred)
+
+# Compare actual and predicted rainfall
+tree_results <- data.frame(
+  Actual = test_data$rainfall,
+  Predicted = tree_pred
+)
+
+# Display first 10 predictions
+head(tree_results, 10)
+# Question 9: Model Evaluation
+
+# Function to calculate evaluation metrics
+evaluate_model <- function(actual, predicted) {
+  
+  # Create confusion matrix
+  cm <- table(
+    Actual = actual,
+    Predicted = predicted
+  )
+  
+  print(cm)
+  
+  # Extract confusion matrix values
+  TP <- cm["yes", "yes"]
+  TN <- cm["no", "no"]
+  FP <- cm["no", "yes"]
+  FN <- cm["yes", "no"]
+  
+  # Calculate evaluation metrics
+  accuracy <- (TP + TN) / sum(cm)
+  
+  precision <- ifelse(
+    TP + FP == 0, 0, TP / (TP + FP)
+  )
+  
+  recall <- ifelse(
+    TP + FN == 0, 0, TP / (TP + FN)
+  )
+  
+  f1_score <- ifelse(
+    precision + recall == 0,
+    0,
+    2 * precision * recall / (precision + recall)
+  )
+  
+  # Display results
+  cat("Accuracy:", round(accuracy, 4), "\n")
+  cat("Precision:", round(precision, 4), "\n")
+  cat("Recall:", round(recall, 4), "\n")
+  cat("F1 Score:", round(f1_score, 4), "\n")
+  
+  return(c(
+    Accuracy = accuracy,
+    Precision = precision,
+    Recall = recall,
+    F1_Score = f1_score
+  ))
+}
+
+# Evaluate Logistic Regression
+cat("\nLOGISTIC REGRESSION RESULTS\n")
+
+log_metrics <- evaluate_model(
+  test_data$rainfall,
+  log_pred
+)
+
+# Evaluate Decision Tree
+cat("\nDECISION TREE RESULTS\n")
+
+tree_metrics <- evaluate_model(
+  test_data$rainfall,
+  tree_pred
+)
+# Question 10: Model Performance Comparison
+
+# Create comparison table
+comparison <- data.frame(
+  Model = c("Logistic Regression", "Decision Tree"),
+  Accuracy = c(log_metrics["Accuracy"],
+               tree_metrics["Accuracy"]),
+  Precision = c(log_metrics["Precision"],
+                tree_metrics["Precision"]),
+  Recall = c(log_metrics["Recall"],
+             tree_metrics["Recall"]),
+  F1_Score = c(log_metrics["F1_Score"],
+               tree_metrics["F1_Score"])
+)
+
+# Display comparison table
+print(comparison, row.names = FALSE)
+
+# Create bar chart for model comparison
+barplot(
+  t(as.matrix(comparison[, 2:5])),
+  beside = TRUE,
+  col = c("skyblue", "lightgreen", "orange", "pink"),
+  names.arg = comparison$Model,
+  main = "Model Performance Comparison",
+  ylab = "Score",
+  ylim = c(0, 1),
+  legend.text = names(comparison)[2:5],
+  args.legend = list(x = "topright", cex = 0.7)
+)
+
+# Identify better model based on F1-score
+if (log_metrics["F1_Score"] >
+    tree_metrics["F1_Score"]) {
+  
+  cat("\nBetter Model: Logistic Regression\n")
+  
+} else if (tree_metrics["F1_Score"] >
+           log_metrics["F1_Score"]) {
+  
+  cat("\nBetter Model: Decision Tree\n")
+  
+} else {
+  
+  cat("\nBoth models have equal F1-scores\n")
+}
+# Question 11: Actual vs Predicted Rainfall
+
+# Create comparison dataframe
+final_results <- data.frame(
+  Actual_Rainfall = test_data$rainfall,
+  Logistic_Regression = log_pred,
+  Decision_Tree = tree_pred
+)
+
+# Display first 20 predictions
+print(head(final_results, 20))
+
+# Display all actual and predicted values
+View(final_results)
+
+# Count correct predictions
+log_correct <- sum(
+  final_results$Actual_Rainfall ==
+    final_results$Logistic_Regression
+)
+
+tree_correct <- sum(
+  final_results$Actual_Rainfall ==
+    final_results$Decision_Tree
+)
+
+# Display correct predictions
+cat("Logistic Regression Correct Predictions:",
+    log_correct, "\n")
+
+cat("Decision Tree Correct Predictions:",
+    tree_correct, "\n")
+
+# Display the best-performing model
+best_model <- comparison$Model[
+  which.max(comparison$F1_Score)
+]
+
+cat("Best Performing Model:", best_model, "\n")
+
+# Save predictions to CSV
+write.csv(
+  final_results,
+  "rainfall_final_predictions.csv",
+  row.names = FALSE
+)
+# Automatic Conclusion
+
+cat("\nFINAL CONCLUSION\n")
+
+cat("Total Dataset Records:", nrow(rainfall), "\n")
+cat("Training Records:", nrow(train_data), "\n")
+cat("Testing Records:", nrow(test_data), "\n")
+
+cat("\nLogistic Regression Accuracy:",
+    round(log_metrics["Accuracy"] * 100, 2), "%\n")
+
+cat("Decision Tree Accuracy:",
+    round(tree_metrics["Accuracy"] * 100, 2), "%\n")
+
+cat("\nBest Model Based on F1-score:",
+    best_model, "\n")

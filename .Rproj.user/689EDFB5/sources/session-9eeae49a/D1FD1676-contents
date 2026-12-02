@@ -1,0 +1,71 @@
+install.packages("RSQLite")
+install.packages("DBI")
+
+library(RSQLite)
+library(DBI)
+
+# Create a new SQLite database file
+con <- dbConnect(RSQLite::SQLite(), "assignment3.db")
+
+dbExecute(con, "
+CREATE TABLE Students (
+  StudentID INTEGER PRIMARY KEY,
+  Name TEXT,
+  Age INTEGER,
+  Gender TEXT,
+  Department TEXT,
+  Course TEXT,
+  CGPA REAL,
+  Email TEXT
+);
+")
+
+dbExecute(con, "
+INSERT INTO Students (Name, Age, Gender, Department, Course, CGPA, Email)
+VALUES
+('Rajesh Sharma', 22, 'Male', 'CSE', 'DBMS', 8.5, 'rajesh@gmail.com'),
+('Anjali Patil', 21, 'Female', 'IT', 'Web Dev', 8.2, 'anjali@gmail.com'),
+('Michael Robertson', 23, 'Male', 'ECE', 'Networks', 7.9, 'michael@gmail.com'),
+('Bhargavi', 22, 'Female', 'CSE', 'AI', 8.7, 'bhargavi@gmail.com'),
+('Ravi Kumar', 24, 'Male', 'ME', 'Robotics', 7.5, 'ravi@gmail.com'),
+('Sneha Joshi', 21, 'Female', 'CSE', 'ML', 8.9, 'sneha@gmail.com'),
+('Amit Verma', 22, 'Male', 'IT', 'Cloud', 8.1, 'amit@gmail.com'),
+('Priya Singh', 23, 'Female', 'CSE', 'Data Science', 9.0, 'priya@gmail.com'),
+('John Doe', 25, 'Male', 'Civil', 'Structures', 7.2, 'john@gmail.com'),
+('Sara Khan', 22, 'Female', 'CSE', 'Cyber Security', 8.4, 'sara@gmail.com');
+")
+
+dbGetQuery(con, "SELECT * FROM Students")
+
+#INSERT
+dbExecute(con, "INSERT INTO Students (Name, Age, Gender, Department, Course, CGPA, Email)
+VALUES ('New Student', 20, 'Male', 'CSE', 'AI', 8.0, 'new@gmail.com');")
+
+#SELECT
+dbGetQuery(con, "SELECT Name, Department, CGPA FROM Students")
+
+#UPDATE
+dbExecute(con, "UPDATE Students SET CGPA = 9.5 WHERE Name = 'Bhargavi';")
+
+#DELETE
+dbExecute(con, "DELETE FROM Students WHERE Name = 'John Doe';")
+
+#DROP
+dbExecute(con, "DROP TABLE IF EXISTS TempTable;")
+
+#DISTINCT
+dbGetQuery(con, "SELECT DISTINCT Department FROM Students")
+
+#ORDER BY
+dbGetQuery(con, "SELECT Name, CGPA FROM Students ORDER BY CGPA DESC")
+
+#ALTER
+dbExecute(con, "ALTER TABLE Students ADD COLUMN Phone TEXT;")
+
+#WHERE
+dbGetQuery(con, "SELECT * FROM Students WHERE CGPA > 8.5")
+
+#GROUP BY
+dbGetQuery(con, "SELECT Department, AVG(CGPA) as AvgCGPA FROM Students GROUP BY Department")
+
+

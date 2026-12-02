@@ -1,0 +1,5 @@
+"Review","Prediction","Fake_Probability","Genuine_Probability"
+"Amazing amazing amazing hotel!!! Best hotel ever!!!","fake",1,0
+"The room was clean and the staff was helpful.","genuine",0,1
+"Excellent service!!! Wonderful!!! Amazing!!!","fake",1,0
+"The check-in process was slightly slow but the room was comfortable.","genuine",0,1
